@@ -33,7 +33,8 @@ Este projeto visa compilar canais Brasileiros sobre tecnologia listados por Tema
   - [IOT](#IOT)
   - [Java](#Java) 
   - [JavaScript](#JavaScript) 
-  - [Laravel](#Laravel) 
+  - [Laravel](#Laravel)
+  - [Linux](#Linux)
   - [.NET](#.NET) 
   - [Node](#Node) 
   - [PHP](#PHP) 
@@ -150,6 +151,9 @@ Este projeto visa compilar canais Brasileiros sobre tecnologia listados por Tema
 ### Laravel
 - [Matheus Battisti](https://www.youtube.com/c/MatheusBattisti)
 - [Mundo dos Computadores](http://www.youtube.com/c/mundodoscomputadores)
+
+### Linux
+[Diolinux](https://www.youtube.com/channel/UCEf5U1dB5a2e2S-XUlnhxSA)
 
 ### .NET
 - [balta.io](https://www.youtube.com/channel/UCgnACLvM9O5lfm9ZBh_d3cg)
