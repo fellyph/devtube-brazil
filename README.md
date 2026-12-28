@@ -6,6 +6,12 @@ Curadoria colaborativa de canais Brasileiros sobre tecnologia.
 
 Este projeto visa compilar canais Brasileiros sobre tecnologia listados por Tema.
 
+## Uso por agentes de IA
+
+- Dados estruturados: [`data/channels.json`](data/channels.json)
+- Skill de recomendação: [`skills/recomendar-canais`](skills/recomendar-canais/SKILL.md)
+- Depois de editar a lista, rode `python3 scripts/build_channels.py`
+
 ## Regras
 
 - O canal precisa ter material em português
